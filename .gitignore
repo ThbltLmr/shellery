@@ -1,3 +1,4 @@
 shellery
+shellery-asan
 *.o
 *.d
